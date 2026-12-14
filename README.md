@@ -1,179 +1,203 @@
 🌿 Willow Terminal
 
-Small Footprint. Extraordinary Power.
-
-A modern, lightweight, GPU-accelerated, Rust-native terminal emulator.
-
-Willow is an advanced terminal emulator engineered by LinuxWays, designed to deliver exceptional performance, a refined user experience, advanced terminal protocol support, and a powerful multitasking environment.
-
-Built with Rust and GPU-accelerated rendering, Willow aims to bring together speed, efficiency, reliability, and developer productivity in one cohesive terminal experience.
-
-Designed for LinuxWays Core OS, LinuxWays Core Desktop, and major Linux distributions.
-
----
-
-<p align="center">Willow v0.3.0
-
-"Rust Native" · "GPU Accelerated" · "Linux Native" · "Open Source"
-
+<h3 align="center">Small Footprint. Extraordinary Power.</h3><p align="center">
+  <img src="https://www.rust-lang.org/logos/rust-logo-512x512.png" width="100" alt="Rust Programming Language Logo">
+</p><p align="center">
+  <strong>Powered by Rust 🦀</strong>
+  <br>
+  A Lightweight, GPU-Accelerated, Rust-Native Terminal Emulator
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Version-0.3.0-38BDF8?style=for-the-badge" alt="Version 0.3.0">
+  <img src="https://img.shields.io/badge/Language-Rust-orange?style=for-the-badge&logo=rust" alt="Rust">
+  <img src="https://img.shields.io/badge/Platform-Linux-86EFAC?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Rendering-GPU--Accelerated-1E293B?style=for-the-badge" alt="GPU Accelerated">
+</p><p align="center">
+  <strong>Engineered by LinuxWays</strong>
 </p>---
 
-01. Project Overview
+01. Introduction
 
-Willow is more than a conventional terminal emulator. It is an evolving terminal platform designed around modern development workflows, advanced rendering capabilities, and efficient resource utilization.
+Willow is a modern, lightweight, GPU-accelerated terminal emulator engineered by LinuxWays using Rust.
 
-Its architecture focuses on:
+Designed for performance, reliability, and developer productivity, Willow brings together advanced terminal emulation, intelligent window management, GPU-rendered interfaces, and modern terminal protocol support.
 
-- Lightweight execution and efficient resource utilization.
-- GPU-accelerated terminal rendering.
-- Advanced terminal emulation and protocol compatibility.
-- Intelligent window and pane management.
-- Developer-focused keyboard interactions.
-- Robust parsing and input handling.
-- Security-conscious engineering practices.
+Willow is being developed for LinuxWays Core OS, LinuxWays Core Desktop, and the broader Linux ecosystem.
+
+Our vision is to create a terminal environment that combines minimal resource overhead with sophisticated functionality, without compromising the flexibility developers expect from modern terminal software.
 
 Project Philosophy
 
-«Build a terminal that feels effortless, performs exceptionally, and remains powerful without unnecessary complexity.»
+«Small Footprint. Extraordinary Power.»
+
+- Minimalism without sacrificing capability.
+- Performance through thoughtful engineering.
+- Memory safety through Rust.
+- Modern GPU-accelerated rendering.
+- Advanced terminal protocol compatibility.
+- Security-conscious development.
+- An excellent experience for Linux developers.
 
 ---
 
-02. What's New in v0.3.0
+02. Release Information
 
-Version 0.3.0 introduces significant improvements across rendering, terminal interaction, developer productivity, protocol compatibility, and parser security.
+Property| Details
+Project| Willow Terminal
+Current Version| 0.3.0
+Project Category| Terminal Emulator
+Primary Language| Rust
+Rendering| GPU-Accelerated
+Target Platform| Linux
+Developer| LinuxWays
+Release Status| v0.3.0
 
-2.1 True Soft-Wrap Line Reflow
+---
 
-A more intelligent terminal text-layout experience.
+03. What's New in v0.3.0
 
-- Logical lines dynamically reflow when windows are resized.
-- Seamless soft-wrapping across different terminal dimensions.
-- Preserves logical line continuity during resizing.
-- Improves readability across changing layouts.
+Version 0.3.0 represents an important engineering milestone, introducing improvements across terminal rendering, text layout, developer productivity, protocol compatibility, and security hardening.
 
-2.2 GPU-Rendered User Interface
+3.1 True Soft-Wrap Line Reflow
 
-A modern graphical interface powered by GPU rendering.
+Willow introduces true logical-line reflow to improve terminal text handling.
 
-Visual components:
+Capabilities:
+
+- Logical lines dynamically unwrap and re-wrap.
+- Seamless text reflow during window resizing.
+- Preserves logical line continuity.
+- Improves readability across changing terminal dimensions.
+
+3.2 GPU-Rendered User Interface
+
+Willow introduces a GPU-rendered interface with modern terminal navigation and visual controls.
+
+Interface components:
 
 - GPU-rendered top tab bar.
 - Interactive split-pane borders.
 - Search overlay.
-- Match highlighting.
+- Search match highlighting.
 - Consistent visual styling.
 
-Willow Color System
+Willow Visual Identity
 
-Component| Hex Color| Purpose
-Active Pane| "#38BDF8"| Active pane identification
-Inactive Pane| "#1E293B"| Subtle pane separation
-Search Highlight| "#86EFAC"| Search match visibility
+UI Component| Hex Color| Purpose
+Active Pane| "#38BDF8"| Active pane indicator
+Inactive Pane| "#1E293B"| Inactive pane border
+Search Highlight| "#86EFAC"| Search match indicator
 
-2.3 Developer Productivity
+3.3 Developer Productivity
 
-Willow introduces a comprehensive set of keyboard-driven productivity features.
+Willow introduces advanced multitasking and keyboard-driven navigation.
 
-Feature| Shortcut
+Feature| Keyboard Shortcut
 Vertical Split| "Ctrl+Shift+D"
 Horizontal Split| "Ctrl+Shift+E"
 Search Overlay| "Ctrl+Shift+F"
 Font Zoom In| "Ctrl++"
 Font Zoom Out| "Ctrl+-"
 Reset Font Size| "Ctrl+0"
-Cycle Between Panes| Pane cycling
+Pane Cycling| Pane navigation
 Open URL| "Ctrl+Click"
 Previous Shell Prompt| "Ctrl+Shift+Up"
 Next Shell Prompt| "Ctrl+Shift+Down"
 
 Additional capabilities:
 
-- Session layout saving and restoration.
+- Session layout saving.
+- Session layout restoration.
 - Interactive pane management.
 - OSC 133 shell prompt navigation.
-- Improved multitasking workflows.
+- Improved terminal multitasking.
 
-2.4 Advanced Terminal Protocol Support
+3.4 Advanced Terminal Protocol Support
 
-Willow expands compatibility with modern terminal interaction protocols.
+Willow expands terminal compatibility through support for important terminal interaction and graphics protocols.
 
 Protocol| Implementation
 SGR Mouse Reporting| "?1006h"
 Kitty Keyboard Protocol| "CSI u"
 Kitty Graphics Protocol| Chunked graphics support
 Sixel Graphics| "DCS ... q" state-machine decoder
-OSC 133| Shell integration and prompt navigation
+OSC 133| Shell integration
 SGR| Select Graphic Rendition
 
-These capabilities establish a stronger foundation for terminal applications, interactive command-line interfaces, graphics, and advanced input handling.
+These implementations provide a foundation for modern terminal applications, advanced keyboard interaction, mouse reporting, and graphical terminal workloads.
 
-2.5 Security & Engineering Hardening
+3.5 Security & Engineering Hardening
 
-Reliability and security are integral to Willow's development.
+Security and reliability remain fundamental engineering priorities.
 
-Version 0.3.0 introduces:
+v0.3.0 improvements:
 
 - "cargo-fuzz" target for "willow-parser".
 - Expanded terminal protocol conformance tests.
-- Improved parser testing coverage.
+- Improved parser testing.
 - Strict dependency license verification.
-- Advisory checks through "deny.toml".
-- More rigorous input and protocol validation.
+- Security advisory checks through "deny.toml".
+- More rigorous protocol and input validation.
 
-The objective is to strengthen parser reliability, reduce unexpected behavior, and improve long-term maintainability.
+Willow emphasizes robust input handling, parser reliability, dependency transparency, and maintainable engineering practices.
 
 ---
 
-03. Core Capabilities
+04. Core Features
 
 Category| Capabilities
+Architecture| Rust-native
 Rendering| GPU-accelerated UI
-Architecture| Rust-native implementation
-Window Management| Tabs and split panes
-Text Layout| Dynamic soft-wrap reflow
-Search| Interactive search and highlighting
-Graphics| Kitty Graphics and Sixel decoding
-Input| Kitty keyboard and SGR mouse
-Shell Integration| OSC 133 prompt navigation
-Sessions| Layout save and restore
+Text Engine| True soft-wrap line reflow
+Tabs| Top tab bar
+Panes| Vertical and horizontal splitting
+Search| Interactive search overlay
+Highlighting| Search match highlighting
 Typography| Dynamic font scaling
+Sessions| Layout save and restore
+Mouse| SGR mouse reporting
+Keyboard| Kitty keyboard protocol
+Graphics| Kitty Graphics and Sixel
+Shell Integration| OSC 133
+Navigation| Interactive pane and prompt navigation
 Security| Fuzzing and dependency auditing
 
 ---
 
-04. Technology & Engineering
+05. Technology Stack
 
-Willow is built around a Rust-native engineering approach.
+Willow follows a Rust-native engineering approach.
 
-Primary Engineering Language
+<p align="center">
+  <img src="https://www.rust-lang.org/logos/rust-logo-512x512.png" width="72" alt="Rust Logo">
+  <br>
+  <strong>RUST</strong>
+  <br>
+  Primary Engineering Language
+</p>Engineering Principles
 
-- Rust
+Principle| Objective
+Memory Safety| Reduce memory-related vulnerabilities
+Performance| Efficient execution and rendering
+Reliability| Robust terminal parsing
+Modularity| Maintainable software architecture
+Interoperability| Terminal protocol compatibility
+Security| Fuzzing and dependency auditing
+Portability| Support across Linux distributions
 
-Engineering Priorities
-
-- Memory safety.
-- Performance efficiency.
-- Reliable terminal parsing.
-- GPU-accelerated rendering.
-- Modular architecture.
-- Protocol interoperability.
-- Maintainable code.
-- Security-oriented testing.
-
-Willow uses Rust's ownership and type systems to establish a foundation for safe and maintainable systems software.
+Rust provides Willow with strong compile-time safety guarantees, ownership-based memory management, and a foundation for reliable systems programming.
 
 ---
 
-05. Designed for the Linux Ecosystem
+06. Linux Ecosystem Compatibility
 
-Willow is being developed as part of the LinuxWays software ecosystem.
+Willow is designed to become part of the broader Linux desktop and developer ecosystem.
 
-Primary Platform
+Primary Platforms
 
 - LinuxWays Core OS
 - LinuxWays Core Desktop
 
-Distribution Compatibility Goals
+Target Linux Distributions
 
 - Arch Linux
 - Debian
@@ -184,72 +208,130 @@ Distribution Compatibility Goals
 - Rocky Linux
 - Other major Linux distributions
 
-The long-term objective is to provide a consistent terminal experience across the Linux ecosystem.
+The objective is to provide a consistent terminal experience across different Linux environments.
 
 ---
 
-06. Development Roadmap
+07. Security & Quality Engineering
 
-Willow is an actively evolving project.
+Willow treats security and software quality as continuous engineering responsibilities.
 
-Its engineering direction prioritizes:
+Current Engineering Focus
 
-1. Rendering performance and efficiency.
-2. Terminal protocol compatibility.
-3. Advanced tab and pane management.
-4. Parser reliability and security.
-5. Improved session management.
-6. Cross-distribution integration.
-7. User experience refinement.
+- Parser fuzzing with "cargo-fuzz".
+- Protocol conformance testing.
+- Dependency license verification.
+- Security advisory checking.
+- Input validation.
+- Parser robustness.
 
-Future capabilities will be introduced through engineering milestones and tested releases.
+Dependency Governance
 
----
-
-07. Project Identity
-
-Project: Willow Terminal
-Version: 0.3.0
-Category: Terminal Emulator
-Primary Language: Rust
-Platform: Linux
-Rendering: GPU Accelerated
-Developer: LinuxWays
-Tagline: Small Footprint. Extraordinary Power.
+"deny.toml" is used to enforce dependency policies and improve supply-chain transparency through license and advisory checks.
 
 ---
 
-08. About LinuxWays
+08. Development Roadmap
 
-Willow is engineered by LinuxWays, an independent technology and open-source engineering initiative focused on Linux systems, infrastructure, platform engineering, and modern software development.
+Willow is an evolving engineering project. Future development will focus on expanding its capabilities while maintaining a lightweight and reliable architecture.
 
-Our engineering philosophy:
+Development Priorities
 
-- Minimalism without sacrificing capability.
-- Performance without unnecessary complexity.
-- Security through thoughtful engineering.
-- Open-source collaboration.
-- Building practical tools for the Linux ecosystem.
+Priority| Engineering Direction
+Rendering| GPU rendering optimization
+Performance| Resource efficiency
+Terminal Engine| Parser reliability
+Compatibility| Expanded protocol support
+Window Management| Advanced tab and pane workflows
+Sessions| Improved session management
+Security| Expanded fuzzing and testing
+Integration| Linux distribution compatibility
+UX| Refined interface and usability
 
-LinuxWays
+Roadmap milestones will evolve alongside development and testing.
+
+---
+
+09. LinuxWays Ecosystem
+
+Willow is part of the LinuxWays engineering ecosystem.
+
+LinuxWays focuses on building modern Linux platforms, infrastructure solutions, security applications, and developer tools.
+
+Engineering Projects
+
+- LinuxWays Core OS — Minimal, performance-oriented Linux operating system.
+- LinuxWays Core Desktop — Advanced Linux desktop environment and platform.
+- LinuxWays Guardian — Universal Linux security intelligence and system protection platform.
+- Willow Terminal — Rust-native, GPU-accelerated terminal emulator.
+- LIQEG — LinuxWays Quality Engine Gate.
+
+LinuxWays Philosophy
 
 Minimal. Fast. Yours.
 
+We believe in engineering software that is efficient, maintainable, secure, and useful to the Linux community.
+
 ---
 
-09. Project Links
+10. Open-Source Development
 
-- GitHub Organization: https://github.com/linuxways25
+Willow is intended to grow through continuous engineering, testing, documentation, and community collaboration.
+
+Contributions from developers, Linux enthusiasts, Rust engineers, testers, and terminal technology enthusiasts can help improve the project.
+
+Areas of contribution include:
+
+- Rust development.
+- GPU rendering.
+- Terminal protocol implementation.
+- Parser testing.
+- Security testing.
+- Linux compatibility.
+- Documentation.
+- Quality assurance.
+
+Please follow the project's contribution guidelines when submitting changes.
+
+---
+
+11. Project Information
+
+Field| Information
+Project Name| Willow Terminal
+Version| 0.3.0
+Developer| LinuxWays
+Language| Rust
+Platform| Linux
+Architecture| Rust-native
+Rendering| GPU-accelerated
+Project Type| Terminal Emulator
+Tagline| Small Footprint. Extraordinary Power.
+
+---
+
+12. Project Links
+
+- GitHub: https://github.com/linuxways25
 - LinuxWays Core OS: https://linuxways-core.lovable.app
+- Rust Programming Language: https://www.rust-lang.org/
 
 ---
 
-<p align="center">🌿 Willow Terminal
+<p align="center">
+  <img src="https://www.rust-lang.org/logos/rust-logo-512x512.png" width="65" alt="Rust Logo">
+</p><h2 align="center">🌿 Willow Terminal</h2><p align="center">
+  <strong>Small Footprint. Extraordinary Power.</strong>
+  <br><br>
+  Engineered with Rust 🦀
+  <br>
+  Built for Linux. Designed for Developers.
+  <br><br>
+  <strong>A LinuxWays Project</strong>
+  <br>
+  <em>Minimal. Fast. Yours.</em>
+</p>---
 
-Small Footprint. Extraordinary Power.
-
-Engineered with Rust. Built for Linux. Designed for Developers.
-
-A LinuxWays Project
-
+<p align="center">
+  Copyright © LinuxWays. All rights reserved to their respective owners.
 </p>
