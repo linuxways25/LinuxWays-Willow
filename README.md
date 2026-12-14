@@ -1,4 +1,4 @@
-🌿 Willow Terminal
+# 🌿 Willow Terminal
 
 <h3 align="center">Small Footprint. Extraordinary Power.</h3><p align="center">
   <img src="https://www.rust-lang.org/logos/rust-logo-512x512.png" width="100" alt="Rust Programming Language Logo">
