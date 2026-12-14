@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Rendering-GPU--Accelerated-1E293B?style=for-the-badge" alt="GPU Accelerated">
 </p><p align="center">
   <strong>Engineered by LinuxWays</strong>
-</p>---
+</p>
 
 01. Introduction
 
