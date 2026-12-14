@@ -330,7 +330,7 @@ Tagline| Small Footprint. Extraordinary Power.
   <strong>A LinuxWays Project</strong>
   <br>
   <em>Minimal. Fast. Yours.</em>
-</p>---
+</p>
 
 <p align="center">
   Copyright © LinuxWays. All rights reserved to their respective owners.
