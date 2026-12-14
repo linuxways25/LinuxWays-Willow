@@ -7,7 +7,7 @@
   <br>
   A Lightweight, GPU-Accelerated, Rust-Native Terminal Emulator
 </p><p align="center">
-  <img src="https://img.shields.io/badge/Version-0.3.0-38BDF8?style=for-the-badge" alt="Version 0.3.0">
+  <img src="https://img.shields.io/badge/Version-1.0.0-38BDF8?style=for-the-badge" alt="Version 0.3.0">
   <img src="https://img.shields.io/badge/Language-Rust-orange?style=for-the-badge&logo=rust" alt="Rust">
   <img src="https://img.shields.io/badge/Platform-Linux-86EFAC?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Rendering-GPU--Accelerated-1E293B?style=for-the-badge" alt="GPU Accelerated">
