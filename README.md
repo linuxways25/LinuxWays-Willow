@@ -43,7 +43,7 @@ Project Philosophy
 
 Property| Details
 Project| Willow Terminal
-Current Version| 0.3.0
+Current Version| 1.0.0
 Project Category| Terminal Emulator
 Primary Language| Rust
 Rendering| GPU-Accelerated
