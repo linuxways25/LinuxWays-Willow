@@ -49,13 +49,13 @@ Primary Language| Rust
 Rendering| GPU-Accelerated
 Target Platform| Linux
 Developer| LinuxWays
-Release Status| v0.3.0
+Release Status| v1.0.0
 
 ---
 
-03. What's New in v0.3.0
+03. What's New in v1.0.0
 
-Version 0.3.0 represents an important engineering milestone, introducing improvements across terminal rendering, text layout, developer productivity, protocol compatibility, and security hardening.
+Version 1.0.0 represents an important engineering milestone, introducing improvements across terminal rendering, text layout, developer productivity, protocol compatibility, and security hardening.
 
 3.1 True Soft-Wrap Line Reflow
 
